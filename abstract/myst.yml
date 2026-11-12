@@ -1,53 +1,54 @@
 version: 1
 project:
-  # id: ubcgif-YEAR-AUTHORS-CONFERENCE
-  # title: TITLE
-  # description: DESCRIPTION
+  id: ubcgif-2026-soler-etal-seg-critical-minerals
+  title: "On the redesign of SimPEG's inversion framework"
+  description: Talk presented at the SEG Critical Minerals Forum 2026
   authors:
-    # - name: AUTHOR 1
-    #   email: EMAIL
-    #   corresponding: true
-    #   orcid: ORCID
-    #   affiliation:
-    #     id: ubc
-    #     name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia
-    # - name: Lindsey J. Heagy
-    #   email: lheagy@eoas.ubc.ca
-    #   corresponding: true
-    #   orcid: 0000-0002-1551-5926
-    #   affiliation: ubc
-    # - name: Douglas W. Oldenburg
-    #   affiliation: ubc
-    #   email: doug@eos.ubc.ca
-    #   orcid: 0000-0002-4327-2124
+    - name: Santiago Soler
+      email: ssoler@eoas.ubc.ca
+      corresponding: true
+      orcid: 0000-0001-9202-5317
+      affiliation:
+        id: ubc
+        name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia
+    - name: Joseph Capriotti
+      orcid: 0000-0003-4762-5377
+      affiliation:
+        name: Center for Gravity, Electrical, and Magnetic Studies (CGEM), Colorado School of Mines, Colorado, United States
+    - name: Johnathan Kuttai
+      affiliation: ubc
+      orcid: 0009-0006-6356-944X
+    - name: Lindsey J. Heagy
+      email: lheagy@eoas.ubc.ca
+      corresponding: false
+      orcid: 0000-0002-1551-5926
+      affiliation: ubc
   # banner: banner.png
   thumbnail: thumbnail.png
-  # subject: Electromagnetics
+  subject: Inversion theory
   venue:
-    # title: CONFERENCE NAME
-    # url: CONFERENCE URL
-  # license: CC-BY-4.0
-  # open_access: true
+    title: SEG Critical Minerals Forum 2026
+    url: https://seg.org/calendar_events/critical-minerals-forum/
+  license: CC-BY-4.0
+  open_access: true
   # doi: DOI
-  # date: YYYY-MM-DD
+  date: 2026-10-27
   abbreviations:
-    # DC: direct current
-    # EM: electromagnetics
-  # github:
-  # bibliography: []
-  # keywords:
-  #   - Controlled source electromagnetics (CSEM)
-  #   - Downhole methods
-  #   - Numerical modelling
-  #   - Electrical properties
-  #   - Magnetic properties
+    DC: direct current
+    IP: induced polarization
+  github: https://github.com/santisoler/2026-seg-critical-minerals-forum
+  bibliography: [references.bib]
+  keywords:
+    - Inversion framework
+    - SimPEG
+    - Python
+    - Open-source
 site:
   template: article-theme
   actions:
-    # - title: pdf
-    #   url: ARTICLE-NAME.pdf
-    #   static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
-  # domains: []
+    - title: abstract
+      url: downloads/soler2026-abstract.pdf
+      static: true
+    - title: slides
+      url: downloads/soler2026-slides.pdf
+      static: true
