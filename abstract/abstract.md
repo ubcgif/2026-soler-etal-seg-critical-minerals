@@ -148,6 +148,6 @@ inverted_model = model
 ## Conclusions
 
 We have created a prototype of SimPEG's new inversion framework that is more modular, extensible, flexible, and interactive.
-The prototype is available at https://github.com/simpeg/inversion-design-ideas under the open-source MIT License.
+The prototype is available at https://github.com/simpeg/inversion-design-ideas under the open-source [MIT License](https://github.com/simpeg/inversion-design-ideas/blob/main/LICENSE).
 Our goal is to progressively incorporate it into SimPEG in the near future: first as an experimental submodule, and then make it the preferred way to run inversions.
 We invite everyone to experiment with it and provide feedback.
