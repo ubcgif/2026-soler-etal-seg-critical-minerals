@@ -23,7 +23,7 @@ project:
       corresponding: false
       orcid: 0000-0002-1551-5926
       affiliation: ubc
-  # banner: banner.png
+  banner: banner.png
   thumbnail: thumbnail.png
   subject: Inversion theory
   venue:
