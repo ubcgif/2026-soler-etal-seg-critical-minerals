@@ -43,12 +43,10 @@ project:
     - SimPEG
     - Python
     - Open-source
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: abstract
       url: downloads/soler2026-abstract.pdf
-      static: true
     - title: slides
       url: downloads/soler2026-slides.pdf
-      static: true
+site:
+  template: article-theme
